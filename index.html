@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Why Yawning Makes Your Eyes Water</title>
+    <!-- Importing Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Importing Inter font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        /* Simple pulse animation for the diagram */
+        @keyframes pulse-squeeze {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+        .animate-pulse-squeeze {
+            animation: pulse-squeeze 2s infinite ease-in-out;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 p-6 md:p-12">
+
+    <div class="max-w-4xl mx-auto bg-white rounded-xl shadow-2xl overflow-hidden">
+        
+        <!-- Header Section -->
+        <div class="bg-blue-600 p-8 text-white text-center">
+            <h1 class="text-3xl md:text-4xl font-bold mb-2">Why Does Yawning Make Your Eyes Water?</h1>
+            <p class="text-lg text-blue-100">It's a completely natural reflex, not a sign of sadness.</p>
+        </div>
+
+        <!-- Main Content Grid -->
+        <div class="p-6 md:p-10 grid grid-cols-1 lg:grid-cols-3 gap-8">
+
+            <!-- Left Column / Main Column -->
+            <div class="lg:col-span-2 space-y-8">
+                
+                <!-- Quick Answer Card -->
+                <div class="bg-blue-50 border-l-4 border-blue-500 p-6 rounded-lg shadow-sm">
+                    <h2 class="text-2xl font-bold text-blue-800 mb-3 flex items-center">
+                        <!-- Icon: Bolt -->
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                        </svg>
+                        Quick Answer
+                    </h2>
+                    <p class="text-base md:text-lg text-gray-700">
+                        When you yawn, the muscles around your eyes and face contract, squeezing the <strong>tear (lacrimal) glands</strong>. This pressure pushes out tears that normally lubricate your eyes, making it look like you’re tearing up.
+                    </p>
+                </div>
+
+                <!-- Classroom Diagram Card -->
+                <div class="bg-gray-50 p-6 rounded-lg shadow-sm border border-gray-200">
+                    <h2 class="text-2xl font-bold text-gray-800 mb-4 flex items-center">
+                        <!-- Icon: Diagram -->
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                          <path stroke-linecap="round" stroke-linejoin="round" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0h6m-6 0H5m4 0v-6m0 0h6m-6 0v6" />
+                        </svg>
+                        Classroom Diagram: The Squeeze
+                    </h2>
+                    <div class="flex flex-col md:flex-row items-center justify-around text-center">
+                        
+                        <!-- Step 1: Muscles -->
+                        <div class="flex flex-col items-center m-2 p-4 rounded-lg">
+                            <!-- Icon: Muscle -->
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10 text-red-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                              <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 10.5L12 3m0 0l7.5 7.5M12 3v18" />
+                            </svg>
+                            <span class="font-semibold text-red-600 mt-2">1. Yawn Muscles Contract</span>
+                            <p class="text-sm text-gray-600">Muscles around the eye tighten.</p>
+                        </div>
+
+                        <!-- Arrow -->
+                        <div class="text-3xl text-gray-400 p-2 transform -rotate-90 md:rotate-0">→</div>
+
+                        <!-- Step 2: Squeeze -->
+                        <div class="flex flex-col items-center m-2 p-4 bg-blue-100 rounded-lg animate-pulse-squeeze">
+                            <!-- Icon: Eye/Gland -->
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10 text-blue-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                              <path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                              <path stroke-linecap="round" stroke-linejoin="round" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
+                            </svg>
+                            <span class="font-semibold text-blue-600 mt-2">2. Lacrimal Gland Squeezed</span>
+                            <p class="text-sm text-gray-600">The "tear factory" gets compressed.</p>
+                        </div>
+                        
+                        <!-- Arrow -->
+                        <div class="text-3xl text-gray-400 p-2 transform -rotate-90 md:rotate-0">→</div>
+
+                        <!-- Step 3: Tears -->
+                        <div class="flex flex-col items-center m-2 p-4 rounded-lg">
+                            <!-- Icon: Tear drop -->
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10 text-cyan-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                              <path stroke-linecap="round" stroke-linejoin="round" d="M18 12H6" />
+                              <path stroke-linecap="round" stroke-linejoin="round" d="M12 18V6" />
+                            </svg>
+                            <span class="font-semibold text-cyan-600 mt-2">3. Tears Pushed Out</span>
+                            <p class="text-sm text-gray-600">Extra tears overflow from the eye.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- The Science Behind It Card -->
+                <div class="bg-white p-6 rounded-lg shadow-sm border border-gray-200">
+                    <h2 class="text-2xl font-bold text-gray-800 mb-4 flex items-center">
+                        <!-- Icon: Microscope -->
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7L8.5 5.5M10 7L11.5 5.5M10 7V4M10 7L8.5 8.5M10 7L11.5 8.5" />
+                        </svg>
+                        🔬 The Science Behind Yawning and Tears
+                    </h2>
+                    <ul class="space-y-4 list-disc list-inside text-gray-700">
+                        <li><strong>Facial Muscle Contraction:</strong> A yawn is a full-body reflex that stretches your jaw, cheeks, and eye muscles. These contractions compress the <strong>lacrimal glands</strong> (located in the upper outer corner of each eye), which are responsible for producing tears.</li>
+                        <li><strong>Tear Overflow:</strong> Normally, tears drain through tiny ducts into your nose. But during a yawn, the sudden squeeze can produce more tears than the ducts can handle, causing the excess to spill out of your eyes.</li>
+                        <li><strong>Protective Lubrication:</strong> Tears aren't just for emotions—they constantly keep your eyes moist, wash away dust, and protect against infection. Yawning may temporarily boost tear flow, giving your eyes a quick “rinse.”</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Right Column / Sidebar -->
+            <div class="lg:col-span-1 space-y-6">
+
+                <!-- Other Contributing Factors Card -->
+                <div class="bg-gray-50 p-6 rounded-lg shadow-sm border border-gray-200">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-3">Other Contributing Factors</h3>
+                    <ul class="space-y-3 list-disc list-inside text-sm text-gray-600">
+                        <li><strong>Dry eyes:</strong> If your eyes are already dry, yawning may trigger extra tearing as compensation.</li>
+                        <li><strong>Allergies or irritation:</strong> These can make your tear glands more sensitive.</li>
+                        <li><strong>Facial nerve stimulation:</strong> The trigeminal nerve may also play a role in stimulating tear release.</li>
+                    </ul>
+                </div>
+
+                <!-- Is It Universal? Card -->
+                <div class="bg-gray-50 p-6 rounded-lg shadow-sm border border-gray-200">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-3 flex items-center">
+                        <!-- Icon: Globe -->
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                          <path stroke-linecap="round" stroke-linejoin="round" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9" />
+                        </svg>
+                        🌍 Is It Universal?
+                    </h3>
+                    <p class="text-sm text-gray-600">
+                        <strong>Yes</strong>—this happens to almost everyone. Some people tear up more than others depending on their tear gland sensitivity, eye dryness, or even how forcefully they yawn.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Footer / Key Takeaway -->
+        <div class="bg-green-600 p-8 text-white">
+            <h2 class="text-2xl font-bold mb-3 flex items-center">
+                <!-- Icon: Checkmark -->
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+                ✅ Key Takeaway
+            </h2>
+            <p class="text-base md:text-lg text-green-50">
+                <strong>Yawning-induced tears are a normal physiological response.</strong> They result from muscle contractions around the eyes that squeeze the tear glands, releasing extra fluid. It’s not a problem unless you notice excessive tearing at other times, which could indicate dry eye syndrome or allergies.
+            </p>
+        </div>
+
+    </div>
+
+</body>
+</html>
